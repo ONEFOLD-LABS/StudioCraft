@@ -14,7 +14,7 @@ base64 = "0.23"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 # Umrisse der Notenschrift für den PDF-Export (schon über egui im Baum).
-skrifa = { version = "0.44", default-features = false, features = ["std"] }
+skrifa = { version = "0.49", default-features = false, features = ["std"] }
 # Instant, das auch im Browser läuft; sonst identisch mit std.
 web-time = "1"
 # Sprache des Systems (Einstellung „Wie das System“); im Browser über navigator.language.
@@ -23,7 +23,7 @@ sys-locale = "0.3"
 zip = { version = "7", default-features = false, features = ["deflate-flate2"] }
 # Backend für zip: reines Rust (miniz_oxide), läuft nativ und im Browser.
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
-egui = { version = "0.37", features = ["default_fonts", "monochrome_emoji_fonts"] }
+egui = { version = "0.38", features = ["default_fonts", "monochrome_emoji_fonts"] }
 # Fensterrahmen-Regel aus storytold/craft-libs (MIT OR Apache-2.0).
 craft-window = { git = "https://github.com/storytold/craft-libs", rev = "56c3c833bb869a140271e2aceec2112322cacc58", default-features = false, features = ["egui"] }
 # Tastaturbelegung: Tasten, Belegungen, Konflikte, eigene Änderungen (storytold/craft-libs,
@@ -58,7 +58,7 @@ js-sys = "0.3"
 web-sys = { version = "0.3", features = ["Window", "Document", "Element", "HtmlElement", "HtmlAnchorElement", "Blob", "BlobPropertyBag", "Url"] }
 
 [dev-dependencies]
-egui_kittest = { version = "0.37", features = ["wgpu", "snapshot"] }
+egui_kittest = { version = "0.38", features = ["wgpu", "snapshot"] }
 image = { version = "0.25", default-features = false, features = ["png"] }
 # Tests der Aufnahme: Eingangspuffer des Recorders füllen.
 rtrb = "0.4"
