@@ -30,7 +30,7 @@ cpal = { version = "0.18", features = ["pipewire"] }
 # Windows: eigener WASAPI-Pfad exklusiv und mit geringer Latenz (src/wasapi.rs). Dieselbe
 # Version und Features wie bei cpal, damit nichts doppelt gebaut wird.
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_Media",
     "Win32_Media_Audio",
