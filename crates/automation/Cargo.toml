@@ -15,7 +15,7 @@ craft-mcp-server = { git = "https://github.com/storytold/craft-libs", rev = "56c
 craft-control = { git = "https://github.com/storytold/craft-libs", rev = "56c3c833bb869a140271e2aceec2112322cacc58" }
 # The app window for agents: screenshots (`ui_screenshot`), its widget tree (AccessKit, as the
 # app builds it for screen readers) and clicks. Same egui as studiocraft-ui.
-egui = { version = "0.37", default-features = false }
+egui = { version = "0.38", default-features = false }
 png = "0.18"
 
 [dev-dependencies]
