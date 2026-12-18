@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   gate:
-    uses: storytold/craft-common-actions/.github/workflows/gate.yml@0bef64f155fcea81edbd9542381777358bfbdcf4 # main 2026-11-20
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@ccc6c8f69c14bd7c4e8ee6af0c13da6cdf466f61 # main 2026-11-20
     with:
       packages: >-
         pkg-config libxkbcommon-dev libwayland-dev libx11-dev libxcb1-dev libxcursor-dev
